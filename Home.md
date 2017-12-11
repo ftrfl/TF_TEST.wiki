@@ -41,6 +41,12 @@
 　　　1003　　　　 AutoSet Static Fast  
 　　　1004　　　　 AutoSet Static DRM  　　
 
+#### 　・同時読取想定タグ数
+　　　電界内にあり応答が見込まれるタグ数(フィルター後)を  
+　　　2のQ乗が近い値となるように「0以上の整数値Q」で指定後 [SetTagPopulation] を押してください。
+
+
+
 ### 　読取
 ### 　ログ
 
