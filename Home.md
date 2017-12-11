@@ -51,7 +51,15 @@
 　　　電界内にあり応答が見込まれるタグ数(フィルター後)を  
 　　　2のQ乗が近い値となるように「0以上の整数値Q」で指定後 [SetTagPopulation] を押してください。
 
-
+#### 　・サーチモード
+　　　以下のタグ応答方法の中から適したものを選択し [SetSearchMode] を押してください。
+　　　Reader Selected
+　　　Single Target 
+　　　Dual Target
+　　　Single Target With Suppression
+　　　No Target
+　　　Single Target BtoA
+　　　Dual_target_with_BtoASelect
 
 ### 　読取
 ### 　ログ
