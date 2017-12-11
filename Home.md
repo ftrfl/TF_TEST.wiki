@@ -11,8 +11,35 @@
 
 ### 　設定 
 #### 　・使用アンテナ設定  (ポート 1～4)
-　　　　　使用するアンテナにチェック後 [SetAntenna]を押してください。
-　　　　　＊ 設定ファイル(R3EngineDemo.exe.Config)に予め IPアドレス をセットしておく事も可能です。
+　　　使用するアンテナにチェック後 [SetAntenna]を押してください。  
+　　　＊ 設定ファイル(R3EngineDemo.exe.Config)に予め IPアドレス をセットしておく事も可能です。
+
+#### 　・アンテナ出力設定  (10.00～80.00dBm 0.25dBm毎)
+　　　a) 全アンテナ共通設定  
+　　　　　出力選択後 [SetPower]を押してください。
+
+　　　b)アンテナ個別設定  
+　　　　　アンテナ番号と出力を選択後 [SetAntennaPower] を押してください。
+
+#### 　・周波数設定 (916.8  918.0  919.2  920.4MHz)
+　　　使用周波数を選択後 [SetChannel] を押してください。
+
+#### 　・InventorySession (S0 S1 S2 S3)
+　　　Sessionを選択後 [SetSession] を押してください。
+
+#### 　・読取モード
+　　　モードを選択後 [SetModeIndex] を押してください。  
+
+　　　Mode番号　　Mode  
+　　　0　　　　　　Max Throughput  
+　　　1　　　　　　Hybrid Mode (High throughput (M=2))   
+　　　2　　　　　　Dense Reader (M=4)  
+　　　3　　　　　　Dense Reader (M=8)  
+　　　5　　　　　　Dense Reader 2 (M=4)  
+　　　1000　　　　 AutoSet  
+　　　1002　　　　 AutoSet Static  
+　　　1003　　　　 AutoSet Static Fast  
+　　　1004　　　　 AutoSet Static DRM  　　
 
 ### 　読取
 ### 　ログ
