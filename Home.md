@@ -12,7 +12,8 @@ Welcome to the TF_TEST wiki!
 -
 ### インライン
 インラインのコードは、**バッククォート** (`` ` ``) で囲みます。
- 
+
+
 ### ブロックレベル
     function f () {
         alert(0);  /* 先頭に4文字のスペース、
@@ -49,6 +50,33 @@ Welcome to the TF_TEST wiki!
 > > スペースを挟んで `>` を重ねると、引用の中で引用ができますが、
 > > GitHubの場合、1行前に空の引用が無いと、正しくマークアップされません。
  
+
+`monospace`.
+
+Horizontal rule:
+
+---
+
+Bullet list:
+
+  * apples
+  * oranges
+  * pears
+
+or
+
+  - apples
+  - oranges
+  - pears
+
+Numbered list:
+
+  1. apples
+  2. oranges
+  3. pears
+
+
+
 //////////////////////////////////////////////////////  
 #RICE(RAIN RFID Readers' Interface Control Engine) SDK for .NET
 RICE SDK for .NETはLLRPリーダーとの通信サービスを提供するための .NETライブラリ (DLL)です。
@@ -157,9 +185,17 @@ llrpReader.Disconnect();
 
 ---
 
-##RICE Demo
+# R3 Engine Demo  
+  LLRPミドルウェア "R3 Engine" 上で作成されたデモアプリです。
 
 ![image](../images/riceDemo.png)
+
+## 操作マニュアル  
+###　リーダーとの接続 / 切断
+###　設定
+###　読取
+###　ログ
+
 
 //////////////////////////////////////////////////////
 
