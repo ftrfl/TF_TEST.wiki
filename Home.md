@@ -1,3 +1,9 @@
+# R3 Engine Demo  
+  LLRPミドルウェア "R3 Engine" 上で作成されたデモアプリです。
+
+![image](../images/riceDemo.png)
+
+
 ## 操作マニュアル  
 ### 　リーダーとの接続 / 切断  
 　　　リーダーの IPアドレス を入力後 [Connect] を押してください。  
