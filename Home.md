@@ -52,14 +52,30 @@
 　　　2のQ乗が近い値となるように「0以上の整数値Q」で指定後 [SetTagPopulation] を押してください。
 
 #### 　・サーチモード
-　　　以下のタグ応答方法の中から適したものを選択し [SetSearchMode] を押してください。
-　　　Reader Selected
-　　　Single Target 
-　　　Dual Target
-　　　Single Target With Suppression
-　　　No Target
-　　　Single Target BtoA
-　　　Dual_target_with_BtoASelect
+　　　以下のタグ応答方法の中から適したものを選択し [SetSearchMode] を押してください。  
+　　　Reader Selected  
+　　　Single Target  
+　　　Dual Target  
+　　　Single Target With Suppression  
+　　　No Target  
+　　　Single Target BtoA  
+　　　Dual_target_with_BtoASelect  
+
+#### 　・読取メモリー領域指定
+　　　[SetMemoryBank]を押した際にチェックされている以下のメモリ領域 先頭4バイトを  
+　　　下部ListViewの MemoryData列に表示します。(チェックしたもののみ　カンマ区切り)  
+　　　□ TID  
+　　　□ User  
+　　　□ Reserved	(アクセスパスワードロックされている場合は 00000000 が表示されます。)  
+
+#### 　・EPCフィルター指定  
+　　　左欄：開始ビット (32がPCBitsの後のEPCエンコード領域の先頭)  　
+　　　右欄：フィルターデータ  
+　　　を指定後 [SetEPCFilter]を押して設定します。  
+
+　　　[ClearEPCFilter]で設定がクリアされます。(表示はそのまま残ります。)  
+
+
 
 ### 　読取
 ### 　ログ
@@ -257,13 +273,6 @@ llrpReader.Disconnect();
 ```
 
 ---
-
-# R3 Engine Demo  
-  LLRPミドルウェア "R3 Engine" 上で作成されたデモアプリです。
-
-![image](../images/riceDemo.png)
-
-
 ライセンス
 ----------
 Copyright &copy; 2011 xxxxxx
