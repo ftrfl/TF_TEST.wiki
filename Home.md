@@ -47,9 +47,9 @@
 　　　1003　　　　 AutoSet Static Fast  
 　　　1004　　　　 AutoSet Static DRM  　　
 
-#### 　・同時読取想定タグ数
-　　　電界内にあり応答が見込まれるタグ数(フィルター後)を  
-　　　2のQ乗が近い値となるように「0以上の整数値Q」で指定後 [SetTagPopulation] を押してください。
+#### 　・読取想定タグ数
+　　　応答が見込まれるタグ数(フィルター後)を2のQ乗が近い値となるように  
+　　　「0以上の整数値Q」で指定後 [SetTagPopulation] を押してください。
 
 #### 　・サーチモード
 　　　以下のタグ応答方法の中から適したものを選択し [SetSearchMode] を押してください。  
@@ -57,25 +57,38 @@
 　　　Single Target  
 　　　Dual Target  
 　　　Single Target With Suppression  
-　　　No Target  
 　　　Single Target BtoA  
 　　　Dual_target_with_BtoASelect  
 
 #### 　・読取メモリー領域指定
-　　　[SetMemoryBank]を押した際にチェックされている以下のメモリ領域 先頭4バイトを  
-　　　下部ListViewの MemoryData列に表示します。(チェックしたもののみ　カンマ区切り)  
+　　　読取を行いたいメモリ領域にチェック後[SetMemoryBank]を押してください。  
+　　　下部ListViewの MemoryData列に表示されます。(先頭4byteのみ カンマ区切り)  
 　　　□ TID  
 　　　□ User  
 　　　□ Reserved	(アクセスパスワードロックされている場合は 00000000 が表示されます。)  
 
 #### 　・EPCフィルター指定  
-　　　左欄：開始ビット (32がPCBitsの後のEPCエンコード領域の先頭)  　
+　　　左欄：開始ビット (32がPCBitsの後のEPCエンコード領域の先頭)  
 　　　右欄：フィルターデータ  
 　　　を指定後 [SetEPCFilter]を押して設定します。  
 
 　　　[ClearEPCFilter]で設定がクリアされます。(表示はそのまま残ります。)  
 
-
+#### 　・Impinj拡張データ取得指定
+　　　以下のチェックしたものを 下部のListViewの「ExtensionData」列 に(有効データとして)表示します。  
+　　　(4項目 カンマ区切り)  
+　　　□ Impinj SerializedTID  
+　　　　　EPCと同時にTID取得  
+　　　□ Impinj PeakRssi  
+　　　　　RSSI値を0.5dBm単位で取得　(ログ出力も有効)  
+　　　□ Impinj PhaseAngle  
+　　　　　位相情報　　　　　　　　　 (ログ出力も有効)  
+　　　□ ImpinjDopplerFrequency  
+　　　　　ドップラー周波数    
+  
+　 [Save Config] を押すと以下が設定ファイルに保管され次回起動時に自動設定されます。
+　　　使用アンテナ設定、アンテナ出力設定、周波数設定、InventorySession、読取モード、  
+　　　読取想定タグ数、サーチモード
 
 ### 　読取
 ### 　ログ
