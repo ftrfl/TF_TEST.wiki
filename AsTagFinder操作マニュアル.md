@@ -39,7 +39,7 @@
 
 
 #### 　　2. タグ方向を検知するにはタグからの応答がある位置で図の様に肘を支点としてAsReaderGunを左右水平に振ってください。  
-　　　![image](../images/abc.png)  
+　　　![image](https://github.com/ftrfl/TF_TEST/blob/master/肘支点.jpg)  
 
 　　　タグ方向が検知されればマークがレーダー円内に赤で表示されます。  
 　　　垂直方向を検知するにはAsReaderGunを上下に振ってください。  
