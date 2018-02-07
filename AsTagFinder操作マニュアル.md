@@ -11,7 +11,7 @@
 　　　接続方法についてはリーダーの説明書をご覧ください。  
 
 ### 　起動後画面  
-　　　![image](../images/abc.png)
+　　　![image](https://github.com/ftrfl/TF_TEST/blob/master/AsTagFinderRader.jpg)
 
 　　　図と異なる画面が表示されている場合は下部メニューで「Search」を選択してください。  
 　　　Top viewは水平方向の位置情報を表します。  
