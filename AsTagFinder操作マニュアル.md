@@ -41,77 +41,15 @@
 　　　読みとられたタグのEPCリストがRSSI,位相,読取周波数 とともに読取順に表示されています。  
 
 
-#### 　・アンテナ出力設定  (10.00～80.00dBm 0.25dBm毎)
-　　　a) 全アンテナ共通設定  
-　　　　　出力選択後 [SetPower]を押してください。
+#### 　　2. タグ方向を検知するにはタグからの応答がある位置で図の様に肘を支点としてAsReaderGunを左右水平に振ってください。  
+　　　![image](../images/abc.png)
+　　　タグ方向が検知されればマークがレーダー円内に赤で表示されます。  
+　　　垂直方向を検知するにはAsReaderGunを上下に振ってください。  
 
-　　　b)アンテナ個別設定  
-　　　　　アンテナ番号と出力を選択後 [SetAntennaPower] を押してください。
 
-#### 　・周波数設定 (916.8  918.0  919.2  920.4MHz)
-　　　使用周波数を選択後 [SetChannel] を押してください。
 
-#### 　・InventorySession (S0 S1 S2 S3)
-　　　Sessionを選択後 [SetSession] を押してください。
 
-#### 　・読取モード
-　　　モードを選択後 [SetModeIndex] を押してください。  
-
-　　　Mode番号　　Mode  
-　　　0　　　　　　Max Throughput  
-　　　1　　　　　　Hybrid Mode (High throughput (M=2))   
-　　　2　　　　　　Dense Reader (M=4)  
-　　　3　　　　　　Dense Reader (M=8)  
-　　　5　　　　　　Dense Reader 2 (M=4)  
-　　　1000　　　　 AutoSet  
-　　　1002　　　　 AutoSet Static  
-　　　1003　　　　 AutoSet Static Fast  
-　　　1004　　　　 AutoSet Static DRM  　　
-
-#### 　・読取想定タグ数
-　　　応答が見込まれるタグ数(フィルター後)を2のQ乗が近い値となるように  
-　　　「0以上の整数値Q」で指定後 [SetTagPopulation] を押してください。
-
-#### 　・サーチモード
-　　　以下のタグ応答方法の中から適したものを選択し [SetSearchMode] を押してください。  
-　　　Reader Selected  
-　　　Single Target  
-　　　Dual Target  
-　　　Single Target With Suppression  
-　　　Single Target BtoA  
-　　　Dual_target_with_BtoASelect  
-
-#### 　・読取メモリー領域指定
-　　　読取を行いたいメモリ領域にチェック後[SetMemoryBank]を押してください。  
-　　　下部ListViewの MemoryData列に表示されます。(先頭4byteのみ カンマ区切り)  
-　　　□ TID  
-　　　□ User  
-　　　□ Reserved	(アクセスパスワードロックされている場合は 00000000 が表示されます。)  
-
-#### 　・EPCフィルター指定  
-　　　左欄：開始ビット (32がPCBitsの後のEPCエンコード領域の先頭)  
-　　　右欄：フィルターデータ  
-　　　を指定後 [SetEPCFilter]を押して設定します。  
-
-　　　[ClearEPCFilter]で設定がクリアされます。(表示はそのまま残ります。)  
-
-#### 　・Impinj拡張データ取得指定
-　　　以下のチェックしたものを 下部のListViewの「ExtensionData」列 に(有効データとして)表示します。  
-　　　(4項目 カンマ区切り)  
-　　　□ Impinj SerializedTID  
-　　　　　EPCと同時にTID取得  
-　　　□ Impinj PeakRssi  
-　　　　　RSSI値を0.5dBm単位で取得　(ログ出力も有効)  
-　　　□ Impinj PhaseAngle  
-　　　　　位相情報　　　　　　　　　 (ログ出力も有効)  
-　　　□ ImpinjDopplerFrequency  
-　　　　　ドップラー周波数    
-  
-　 [Save Config] を押すと以下が設定ファイルに保管され次回起動時に自動設定されます。  
-　　　使用アンテナ設定、アンテナ出力設定、周波数設定、InventorySession、読取モード、  
-　　　読取想定タグ数、サーチモード
-
-### 　読取  
+### 　AAA  
 　　　読取を開始するには各種設定完了後   
 　　　[Start] を押してください。  
 　　　読取開始後 [Stop]を押すと読取終了します。  
@@ -119,14 +57,3 @@
 　　　これまでの読取表示結果をクリアするには [Clear]を押してください。  
 　　　(読取中も操作可能)
 
-### 　ログ
-　　　実行ファイルがあるフォルダ直下のLOGフォルダに  
-　　　yyyymmddhhmmss.csv のファイル名でログが作成されます。  
-　　　(読取開始時刻)  
-
-　　　先頭行に設定項目情報  
-　　　以降は以下のフォーマットでログが記録されます。  
-
-　　　　読取時刻　EPC　PeakRssi　PhaseAngle　ChannelIndex　Antennaポート番号  
-
-　　　　例　2017/12/18 18:24:11.144,E28011700000020987DC4D86,-43.5,354.7,1,2
