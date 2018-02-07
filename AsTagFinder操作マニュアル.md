@@ -71,7 +71,7 @@
 　　　　　初期設定では設定項目リストに以下のRSSI値が表示されています。
 　　　　　Close:-40.0,  Near:-55.0,  Far:-72.0
 
-　　　　　![image](https://github.com/ftrfl/TF_TEST/blob/master/aaa.jpg)
+　　　　　![image](https://github.com/ftrfl/TF_TEST/blob/master/RSSI_RANGE.jpg)
 
 　　　　　それぞれの値はレーダー円の各層に入る為の最低値を表します。
 
