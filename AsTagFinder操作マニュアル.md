@@ -6,7 +6,7 @@
   タグの探索方法について説明します。  
 ### 　アプリの起動
 
-　　　![image](../images/abc.png)  
+　　　![image](https://github.com/ftrfl/TF_TEST/blob/master/AsTagFinderIcon.jpg)  
 　　　上のアイコンからアプリを起動します。  
 　　　iOS端末とAsReaderGun が接続されていない場合は画面下部に   
 　　　「No reader connected」と表示されています。  
