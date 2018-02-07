@@ -1,6 +1,4 @@
 # AsTagFinder
-![image](../images/abc.png)
-
 
 ## 操作マニュアル
   タグの探索方法について説明します。  
