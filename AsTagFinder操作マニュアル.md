@@ -68,8 +68,8 @@
 
 　　　1. 下部メニュー「Settings」-> RSSI Range(dbm)  
 　　　　　リストの各項目の表示内容は以下となっています。  
-　　　　　　　XXXX                                   <-- EPC Prefix 
-　　　　　　　Close:xxx,  Near:xxx,  Far:xxx         <-- RSSI値
+　　　　　　　XXXX                                   <-- EPC Prefix  
+　　　　　　　Close:xxx,  Near:xxx,  Far:xxx         <-- RSSI値  
 
 　　　　　EPC Prefix: 設定の対称となるタグのコード先頭部（未指定時空白）　複数項目に合致する場合は桁が長い方が有効  
 　　　　　RSSI値: 各値はレーダー円の各層内に入る為の最低値を表します。  
