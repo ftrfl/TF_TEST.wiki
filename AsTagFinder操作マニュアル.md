@@ -68,13 +68,11 @@
 
 　　　1. 下部メニュー「Settings」-> RSSI Range(dbm)  
 　　　　　リストの各項目の表示内容は以下となっています。  
-　　　　　　　XXXX  <-- EPC Prefix...設定の対称となるタグのコード先頭部（未指定時空白）　複数項目に合致する場合は桁が長い方が有効  
-　　　　　　　Close:xxx,  Near:xxx,  Far:xxx  
+　　　　　　　XXXX                                   <-- EPC Prefix 
+　　　　　　　Close:xxx,  Near:xxx,  Far:xxx         <-- RSSI値
 
-　　　　　初期設定では設定項目リストに以下のRSSI値が表示されています。  
-　　　　　Close:-40.0,  Near:-55.0,  Far:-72.0  
-
-　　　　　それぞれの値はレーダー円の各層内に入る為の最低値を表します。  
+　　　　　EPC Prefix: 設定の対称となるタグのコード先頭部（未指定時空白）　複数項目に合致する場合は桁が長い方が有効 
+　　　　　RSSI値: 各値はレーダー円の各層内に入る為の最低値を表します。  
 　　　　　![image](https://github.com/ftrfl/TF_TEST/blob/master/RSSI_RANGE.jpg)  
 
 　　　2. 新たな設定を追加したい場合は画面右上の「＋」を、既存の設定を変更したい場合はその項目をタッチする。  
